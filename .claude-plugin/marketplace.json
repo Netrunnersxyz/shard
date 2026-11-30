@@ -1,0 +1,25 @@
+{
+  "name": "shard.space",
+  "owner": {
+    "name": "Netrunners"
+  },
+  "description": "Shard by Netrunners: your lockers of documents, links, pictures and artifacts beside Claude, with a stage to browse them.",
+  "plugins": [
+    {
+      "name": "shard-map",
+      "displayName": "Shard",
+      "author": {
+        "name": "Netrunners",
+        "email": "hello@netrunners.xyz"
+      },
+      "homepage": "https://shard.space",
+      "source": {
+        "source": "archive",
+        "url": "https://shard.space/windows/shard-map-0.1.10-windows-x64.zip",
+        "sha256": "d456f721a28942114a76572551620ca19a0cb8cec76f9668c8c439f57da057ee"
+      },
+      "version": "0.1.10",
+      "description": "The Shard bar above the chat, the Shard server and the stage, with a data folder of your own."
+    }
+  ]
+}
