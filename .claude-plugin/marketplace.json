@@ -15,10 +15,10 @@
       "homepage": "https://shard.space",
       "source": {
         "source": "archive",
-        "url": "https://shard.space/windows/shard-map-0.1.11-windows-x64.zip",
-        "sha256": "b7b8b4ee4d3aa34c238b7490272d28030cc5aa63e2346e5b2eb7f8728d347f33"
+        "url": "https://shard.space/windows/shard-map-0.1.12-windows-x64.zip",
+        "sha256": "72ed95b641402fb31a50aefcba49adc0f93de44d31fb160a1d9d12429fdc7c81"
       },
-      "version": "0.1.11",
+      "version": "0.1.12",
       "description": "The Shard bar above the chat, the Shard server and the stage, with a data folder of your own."
     }
   ]
